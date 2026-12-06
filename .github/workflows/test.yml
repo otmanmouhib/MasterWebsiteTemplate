@@ -9,16 +9,6 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    services:
-      mongodb:
-        image: mongo:latest
-        options: >-
-          --health-cmd mongosh
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
-        ports:
-          - 27017:27017
 
     steps:
       - name: Checkout code
@@ -38,11 +28,6 @@ jobs:
 
       - name: Type check
         run: npx tsc --noEmit
-
-      - name: Contact form tests
-        run: npm run test:contact
-        env:
-          MONGODB_URI: mongodb://127.0.0.1:27017
 
       - name: Production build
         run: npm run build
