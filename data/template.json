@@ -1,0 +1,359 @@
+{
+  "siteContent": [
+    {
+      "key": "site",
+      "status": "published",
+      "content": {
+        "name": "Entreprise Exemple",
+        "description": "Un site de démonstration pour présenter une entreprise, ses offres et ses actualités.",
+        "email": "contact@example.com",
+        "phones": [
+          "+33 1 00 00 00 00"
+        ],
+        "addressLines": [
+          "Adresse de démonstration",
+          "Ville, pays"
+        ]
+      }
+    },
+    {
+      "key": "home",
+      "status": "published",
+      "content": {
+        "eyebrow": "Bienvenue",
+        "title": "Des solutions adaptées à vos projets",
+        "description": "Découvrez notre entreprise, nos services et nos produits. Ce contenu est fourni à titre de démonstration.",
+        "strengths": [
+          {
+            "title": "À votre écoute",
+            "description": "Nous prenons le temps de comprendre vos besoins."
+          },
+          {
+            "title": "Accompagnement",
+            "description": "Un suivi adapté à chaque étape de votre projet."
+          },
+          {
+            "title": "Solutions adaptées",
+            "description": "Des propositions en fonction de vos objectifs."
+          },
+          {
+            "title": "Relation durable",
+            "description": "Une collaboration fondée sur la confiance."
+          }
+        ],
+        "offers": [
+          {
+            "label": "Nos services",
+            "title": "Un accompagnement adapté",
+            "description": "Découvrez les services proposés pour vos projets.",
+            "bullets": [
+              "Conseil",
+              "Réalisation",
+              "Suivi"
+            ],
+            "href": "/services",
+            "linkLabel": "Voir les services"
+          },
+          {
+            "label": "Nos produits",
+            "title": "Une sélection de produits",
+            "description": "Parcourez notre catalogue de démonstration.",
+            "bullets": [
+              "Produits sélectionnés",
+              "Informations détaillées",
+              "Demande de devis"
+            ],
+            "href": "/products",
+            "linkLabel": "Voir les produits"
+          }
+        ],
+        "approachTitle": "Une approche en trois étapes",
+        "approachDescription": "De la première discussion au suivi de votre projet.",
+        "steps": [
+          {
+            "title": "Échanger",
+            "description": "Nous discutons de votre projet et de vos objectifs."
+          },
+          {
+            "title": "Proposer",
+            "description": "Nous préparons une proposition adaptée."
+          },
+          {
+            "title": "Réaliser",
+            "description": "Nous vous accompagnons dans la réalisation."
+          }
+        ]
+      }
+    },
+    {
+      "key": "about",
+      "status": "published",
+      "content": {
+        "title": "À propos de notre entreprise",
+        "description": "Cette page présente une entreprise fictive. Remplacez ce texte par votre histoire et votre activité.",
+        "mission": "Accompagner nos clients avec des solutions adaptées à leurs besoins.",
+        "values": [
+          "Écoute",
+          "Qualité",
+          "Engagement"
+        ],
+        "expertiseTitle": "Notre expertise",
+        "expertiseDescription": "Présentez ici les domaines dans lesquels votre entreprise intervient.",
+        "sectors": [
+          "Conseil",
+          "Services",
+          "Produits"
+        ],
+        "approach": "Nous construisons chaque projet avec nos clients, de la découverte des besoins au suivi."
+      }
+    },
+    {
+      "key": "contact",
+      "status": "published",
+      "content": {
+        "title": "Parlons de votre projet",
+        "description": "Contactez-nous pour nous présenter votre besoin.",
+        "highlights": [
+          "Échange personnalisé",
+          "Suivi de votre demande"
+        ],
+        "commitments": [
+          "Une réponse adaptée à votre besoin",
+          "Un accompagnement à chaque étape"
+        ],
+        "projectTypes": [
+          "Conseil",
+          "Service",
+          "Produit",
+          "Autre"
+        ]
+      }
+    },
+    {
+      "key": "services",
+      "status": "published",
+      "content": {
+        "title": "Nos services",
+        "description": "Découvrez nos services de démonstration et contactez-nous pour en savoir plus."
+      }
+    },
+    {
+      "key": "products",
+      "status": "published",
+      "content": {
+        "title": "Nos produits",
+        "description": "Parcourez notre sélection de produits de démonstration."
+      }
+    },
+    {
+      "key": "boutique",
+      "status": "published",
+      "content": {
+        "title": "Notre catalogue",
+        "description": "Découvrez les articles et leurs caractéristiques."
+      }
+    },
+    {
+      "key": "news",
+      "status": "published",
+      "content": {
+        "title": "Nos actualités",
+        "description": "Retrouvez les dernières nouvelles de notre entreprise."
+      }
+    },
+    {
+      "key": "references",
+      "status": "published",
+      "content": {
+        "title": "Nos références",
+        "description": "Présentez ici des projets et témoignages réels, avec l'accord de vos clients.",
+        "highlights": [
+          {
+            "label": "Projets",
+            "value": "À compléter"
+          },
+          {
+            "label": "Études de cas",
+            "value": "À compléter"
+          },
+          {
+            "label": "Témoignages",
+            "value": "À compléter"
+          }
+        ]
+      }
+    },
+    {
+      "key": "certifications",
+      "status": "published",
+      "content": {
+        "title": "Nos certifications",
+        "description": "Présentez ici les qualifications et certifications vérifiées de votre entreprise.",
+        "highlights": [
+          {
+            "label": "Qualifications",
+            "value": "À compléter"
+          },
+          {
+            "label": "Normes",
+            "value": "À compléter"
+          },
+          {
+            "label": "Documents",
+            "value": "À compléter"
+          }
+        ]
+      }
+    }
+  ],
+  "serviceCategories": [
+    {
+      "slug": "general",
+      "label": "Offre générale",
+      "shortDescription": "Services de démonstration.",
+      "status": "published",
+      "domains": [
+        {
+          "slug": "solutions",
+          "label": "Solutions",
+          "description": "Solutions de démonstration."
+        }
+      ]
+    }
+  ],
+  "productCategories": [
+    {
+      "slug": "general",
+      "label": "Offre générale produits",
+      "shortDescription": "Produits de démonstration.",
+      "status": "published"
+    },
+    {
+      "slug": "accessoires",
+      "label": "Accessoires",
+      "shortDescription": "Accessoires de démonstration.",
+      "status": "published"
+    }
+  ],
+  "services": [
+    {
+      "slug": "conseil-personnalise",
+      "title": "Conseil personnalisé",
+      "shortDescription": "Un premier accompagnement pour définir votre projet.",
+      "description": "Un service de démonstration à adapter à votre entreprise.",
+      "methodology": [
+        "Échange sur les besoins",
+        "Analyse des possibilités",
+        "Présentation d'une proposition"
+      ],
+      "deliverable": "Une proposition adaptée à votre projet.",
+      "poleId": "general",
+      "domainId": "solutions",
+      "status": "published"
+    },
+    {
+      "slug": "accompagnement-projet",
+      "title": "Accompagnement de projet",
+      "shortDescription": "Un suivi adapté tout au long de votre projet.",
+      "description": "Un exemple de service pour présenter votre accompagnement.",
+      "methodology": [
+        "Définition des étapes",
+        "Mise en œuvre",
+        "Suivi"
+      ],
+      "deliverable": "Un suivi adapté aux objectifs définis.",
+      "poleId": "general",
+      "domainId": "solutions",
+      "status": "published"
+    },
+    {
+      "slug": "service-brouillon",
+      "title": "Exemple de brouillon",
+      "shortDescription": "Ce brouillon ne doit pas être public.",
+      "description": "Contenu de test non publié.",
+      "methodology": [],
+      "deliverable": "",
+      "poleId": "general",
+      "domainId": "solutions",
+      "status": "draft"
+    }
+  ],
+  "products": [
+    {
+      "slug": "produit-exemple",
+      "title": "Produit exemple",
+      "shortDescription": "Un produit de démonstration à personnaliser.",
+      "description": "Présentez ici votre produit et ses avantages.",
+      "specs": [
+        {
+          "label": "Caractéristique",
+          "value": "À personnaliser"
+        }
+      ],
+      "performance": "Décrivez les bénéfices de votre produit.",
+      "poleId": "general",
+      "status": "published"
+    }
+  ],
+  "boutiqueCategories": [
+    {
+      "slug": "exemples",
+      "label": "Articles exemples",
+      "description": "Catégorie de démonstration.",
+      "subcategories": [
+        {
+          "slug": "accessoires",
+          "label": "Accessoires"
+        }
+      ],
+      "status": "published"
+    }
+  ],
+  "boutique": [
+    {
+      "slug": "article-exemple",
+      "title": "Article exemple",
+      "shortDescription": "Un article de démonstration.",
+      "description": "Remplacez cet exemple par un article de votre catalogue.",
+      "details": [
+        "Détail à personnaliser"
+      ],
+      "specs": [
+        {
+          "label": "Caractéristique",
+          "value": "À personnaliser"
+        }
+      ],
+      "price": 25,
+      "currency": "EUR",
+      "availability": "Sur demande",
+      "inStock": false,
+      "boutiqueCategoryId": "exemples",
+      "boutiqueSubcategoryId": "accessoires",
+      "status": "published"
+    }
+  ],
+  "newsCategories": [
+    {
+      "id": "actualites",
+      "label": "Actualités",
+      "description": "Actualités de démonstration.",
+      "subcategories": [],
+      "status": "published"
+    }
+  ],
+  "news": [
+    {
+      "slug": "bienvenue",
+      "title": "Bienvenue sur notre site",
+      "date": "2026-01-01",
+      "publishedAt": "2026-01-01",
+      "categoryId": "actualites",
+      "summary": "Découvrez notre site de démonstration.",
+      "content": [
+        "Cet article présente un exemple de contenu à remplacer par vos propres actualités."
+      ],
+      "status": "published"
+    }
+  ]
+}

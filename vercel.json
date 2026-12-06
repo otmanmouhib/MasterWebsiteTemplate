@@ -1,0 +1,21 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "nodejs": "20.x",
+  "env": [
+    "MONGODB_URI",
+    "MONGODB_DB",
+    "GMAIL_USER",
+    "GMAIL_APP_PASSWORD",
+    "CONTACT_NOTIFICATION_EMAIL"
+  ],
+  "regions": ["cdg1", "fra1", "lhr1"],
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  }
+}

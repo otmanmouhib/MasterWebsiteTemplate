@@ -1,0 +1,13 @@
+.git
+.gitignore
+README.md
+README_COMPREHENSIVE.md
+docs/
+*.backup
+temp-*
+.env.local
+.env.atlas.backup
+AGENTS.md
+Plan to update prods and services.md
+architecture prod & service
+tests/
