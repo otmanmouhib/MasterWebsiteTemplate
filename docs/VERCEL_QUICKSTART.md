@@ -69,6 +69,10 @@ Gmail SMTP is used to send contact form emails.
 6. Click "Deploy"
 7. Wait 2-5 minutes for build to complete
 
+Vercel does not automatically use your local `.env.local` file. Set the variables
+for the Production environment in Vercel before deploying. The template uses
+the Paris function region (`cdg1`); Hobby projects support one function region.
+
 ### Option B: Via Vercel CLI
 
 ```bash
